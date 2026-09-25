@@ -23,15 +23,30 @@ export function HowToOrder() {
 
         {/* Botões de Ação com Ícones */}
         <div className="flex flex-col md:flex-row justify-center gap-6 mb-16">
-          <a href="#" className="flex items-center justify-center gap-2 bg-red-600 text-white px-8 py-4 rounded-xl font-sans text-xl shadow-md hover:bg-red-700 transition-colors">
+          <a 
+            href="https://www.ifood.com.br/delivery/valparaiso-de-goias-go/marcela-frazao-doces-ypiranga/51ff5380-868e-44eb-ae80-9a87aaf29f6f?utm_medium=share" 
+            target="_blank"
+            rel="noopener noreferrer"
+            className="flex items-center justify-center gap-2 bg-red-600 text-white px-8 py-4 rounded-xl font-sans text-xl shadow-md hover:bg-red-700 transition-colors"
+          >
             <SiIfood className="text-2xl shrink-0" />
             Pedir no iFood
           </a>
-          <a href="#" className="flex items-center justify-center gap-2 bg-green-500 text-white px-8 py-4 rounded-xl font-sans text-xl shadow-md hover:bg-green-600 transition-colors">
+          <a 
+            href="https://wa.me/5561983030191" 
+            target="_blank"
+            rel="noopener noreferrer"
+            className="flex items-center justify-center gap-2 bg-green-500 text-white px-8 py-4 rounded-xl font-sans text-xl shadow-md hover:bg-green-600 transition-colors"
+          >
             <FaWhatsapp className="text-2xl shrink-0" />
             Chamar no WhatsApp
           </a>
-          <a href="#" className="flex items-center justify-center gap-2 bg-gradient-to-r from-purple-500 to-pink-500 text-white px-8 py-4 rounded-xl font-sans text-xl shadow-md hover:opacity-90 transition-opacity">
+          <a 
+            href="https://www.instagram.com/marcelafrazaodoces/" 
+            target="_blank"
+            rel="noopener noreferrer"
+            className="flex items-center justify-center gap-2 bg-gradient-to-r from-purple-500 to-pink-500 text-white px-8 py-4 rounded-xl font-sans text-xl shadow-md hover:opacity-90 transition-opacity"
+          >
             <FaInstagram className="text-2xl shrink-0" />
             Ver no Instagram
           </a>

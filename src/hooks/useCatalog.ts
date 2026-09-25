@@ -87,25 +87,29 @@ export function useCatalog() {
                     id: "doces-classicos",
                     name: "Doces Clássicos",
                     description: "Sabores: Amendoim, Brigadeiro, Brigadeiro Branco, Coco (Beijinho) e Ninho.",
-                    price: "R$ 150,00 o cento"
+                    price: "R$ 150,00 o cento",
+                    image: "/imagens/catalogo/doces/doces_classicos.png"
                 },
                 {
                     id: "doces-especiais",
                     name: "Doces Especiais",
                     description: "Sabores: Churros, Coco e ameixa (Olho de sogra), Dois amores (Brigadeiro e brigadeiro branco), Maracujá, Morango (Nesquik) e Oreo.",
-                    price: "R$ 170,00 o cento"
+                    price: "R$ 170,00 o cento",
+                    image: "/imagens/catalogo/doces/doces_especiais.png"
                 },
                 {
                     id: "doces-premium",
                     name: "Doces Premium",
                     description: "Sabores: Brigadeiro belga (Granulado nobre), Brigadeiro brûlée, Ferrero, Ninho c/ Nutella®, Nozes e Paçoca.",
-                    price: "R$ 195,00 o cento"
+                    price: "R$ 195,00 o cento",
+                    image: "/imagens/catalogo/doces/doces_premium.png"
                 },
                 {
                     id: "doces-personalizados",
                     name: "Doces Personalizados",
                     description: "Doces decorados e personalizados da maneira que você quiser para a sua celebração.",
-                    price: "A partir de R$ 225,00 o cento"
+                    price: "A partir de R$ 225,00 o cento",
+                    image: "/imagens/catalogo/doces/doces_personalizados.png"
                 }
             ],
             importantInfo: [

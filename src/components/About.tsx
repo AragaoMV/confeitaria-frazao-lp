@@ -42,14 +42,24 @@ export function About() {
             <div className="flex flex-col sm:flex-row justify-start gap-4 sm:gap-6 font-sans text-base md:text-lg font-bold">
               
               {/* Botão do Instagram */}
-              <a href="#" className="text-secundaria hover:text-primaria transition-colors flex items-center justify-start gap-2 group w-fit">
+              <a 
+                href="https://www.instagram.com/marcelafrazaodoces/" 
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-secundaria hover:text-primaria transition-colors flex items-center justify-start gap-2 group w-fit"
+              >
                 <FaInstagram className="text-xl md:text-2xl shrink-0" />
                 Siga nosso Instagram 
                 <span className="group-hover:translate-x-2 transition-transform">→</span>
               </a>
 
               {/* Botão do Curso Hotmart */}
-              <a href="#" className="text-secundaria hover:text-primaria transition-colors flex items-center justify-start gap-2 group w-fit">
+              <a 
+                href="https://hotm.io/7YkYPDy" 
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-secundaria hover:text-primaria transition-colors flex items-center justify-start gap-2 group w-fit"
+              >
                 <MdSchool className="text-xl md:text-2xl shrink-0" />
                 Aprenda comigo
                 <span className="group-hover:translate-x-2 transition-transform">→</span>

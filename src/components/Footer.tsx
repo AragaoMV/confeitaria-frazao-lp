@@ -1,5 +1,7 @@
 import Image from "next/image"; 
-import { FaInstagram, FaFacebook, FaTiktok } from "react-icons/fa";
+import { FaInstagram, FaWhatsapp } from "react-icons/fa";
+import { SiIfood } from "react-icons/si";
+import { MdSchool } from "react-icons/md";
 
 export function Footer() {
     return (
@@ -14,7 +16,7 @@ export function Footer() {
                         alt="Monograma Confeitaria Marcela" 
                         width={120} 
                         height={120} 
-                        className="w-[100px] h-[100px] md:w-[120px] md:h-[120px] mx-auto md:mx-0 object-cover mb-5 border-2" 
+                        className="w-[100px] h-[100px] md:w-[120px] md:h-[120px] mx-auto md:mx-0 object-cover mb-5 border-2 border-primaria-clara/30 rounded-full" 
                     />
 
                     <h3 className="text-3xl font-sans mb-4 text-primaria-clara">Marcela Frazão Doces</h3>
@@ -43,14 +45,37 @@ export function Footer() {
 
                         {/* Ícones Sociais */}
                         <div className="flex gap-3 mt-auto">
-                            <a href="#" className="bg-fundo text-secundaria p-2.5 rounded-full hover:bg-primaria hover:text-fundo transition-colors">
+                            <a 
+                                href="https://www.instagram.com/marcelafrazaodoces/" 
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                className="bg-fundo text-secundaria p-2.5 rounded-full hover:bg-primaria hover:text-fundo transition-colors"
+                            >
                                 <FaInstagram size={18} />
                             </a>
-                            <a href="#" className="bg-fundo text-secundaria p-2.5 rounded-full hover:bg-primaria hover:text-fundo transition-colors">
-                                <FaFacebook size={18} />
+                            <a 
+                                href="https://hotm.io/7YkYPDy" 
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                className="bg-fundo text-secundaria p-2.5 rounded-full hover:bg-primaria hover:text-fundo transition-colors"
+                            >
+                                <MdSchool size={18} />
                             </a>
-                            <a href="#" className="bg-fundo text-secundaria p-2.5 rounded-full hover:bg-primaria hover:text-fundo transition-colors">
-                                <FaTiktok size={18} />
+                            <a 
+                                href="https://wa.me/5561983030191" 
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                className="bg-fundo text-secundaria p-2.5 rounded-full hover:bg-primaria hover:text-fundo transition-colors"
+                            >
+                                <FaWhatsapp size={18} />
+                            </a>
+                            <a 
+                                href="https://www.ifood.com.br/delivery/valparaiso-de-goias-go/marcela-frazao-doces-ypiranga/51ff5380-868e-44eb-ae80-9a87aaf29f6f?utm_medium=share" 
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                className="bg-fundo text-secundaria p-2.5 rounded-full hover:bg-primaria hover:text-fundo transition-colors"
+                            >
+                                <SiIfood size={18} />
                             </a>
                         </div>
                     </div>
